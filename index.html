@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Neon Abyss Hole</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="game"></canvas>
+
+  <div class="hud">
+    <div class="brand">
+      <p class="eyebrow">Neon Singularity</p>
+      <h1>霓虹黑洞吞噬</h1>
+      <p class="subtitle">移动、吸附、吞噬，直到连恒星都被你拖入深渊。</p>
+    </div>
+
+    <div class="stats">
+      <div class="stat-card">
+        <span>阶段</span>
+        <strong id="tierLabel">事件视界</strong>
+      </div>
+      <div class="stat-card">
+        <span>质量</span>
+        <strong id="massLabel">0</strong>
+      </div>
+      <div class="stat-card">
+        <span>吞噬数</span>
+        <strong id="scoreLabel">0</strong>
+      </div>
+      <div class="stat-card">
+        <span>连吞倍率</span>
+        <strong id="comboLabel">x1.0</strong>
+      </div>
+    </div>
+
+    <div class="progress-shell">
+      <div class="progress-copy">
+        <span>下一阶段</span>
+        <strong id="nextLabel">吞行星体</strong>
+      </div>
+      <div class="progress-track">
+        <div id="progressBar" class="progress-bar"></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="hint" class="hint">
+    <p>鼠标 / 触摸移动，`WASD` 也可微调。先吞碎片和能量球，体积大了再去吃行星与恒星。</p>
+  </div>
+
+  <div id="overlay" class="overlay hidden">
+    <div class="overlay-card">
+      <p class="eyebrow">Collapse Report</p>
+      <h2 id="overlayTitle">你的奇点坍缩了</h2>
+      <p id="overlayText">避开过于巨大的天体，继续吞噬变强。</p>
+      <div class="overlay-stats">
+        <div>
+          <span>最终阶段</span>
+          <strong id="finalTier">事件视界</strong>
+        </div>
+        <div>
+          <span>最终质量</span>
+          <strong id="finalMass">0</strong>
+        </div>
+        <div>
+          <span>吞噬总数</span>
+          <strong id="finalScore">0</strong>
+        </div>
+      </div>
+      <button id="restartButton" type="button">再次吞噬</button>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
